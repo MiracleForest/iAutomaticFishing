@@ -7,7 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [1.6.0] - 2026-02-22
+## [1.7.0] - 2026-11-30
+
+- Adapted to LeviLamina 26.60.x @zimuya4153
+
+## [1.6.0] - 2026-09-22
 
 - Adapted to LeviLamina 26.51.x @zimuya4153
 
@@ -48,7 +52,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Initial release @zimuya4153
 
-[Unreleased]: https://github.com/MiracleForest/iAutomaticFishing/compare/v1.6.0...HEAD
+[Unreleased]: https://github.com/MiracleForest/iAutomaticFishing/compare/v1.7.0...HEAD
+[1.7.0]: https://github.com/MiracleForest/iAutomaticFishing/compare/v1.6.0...v1.7.0
 [1.6.0]: https://github.com/MiracleForest/iAutomaticFishing/compare/v1.5.0...v1.6.0
 [1.5.0]: https://github.com/MiracleForest/iAutomaticFishing/compare/v1.4.0...v1.5.0
 [1.4.0]: https://github.com/MiracleForest/iAutomaticFishing/compare/v1.3.0...v1.4.0

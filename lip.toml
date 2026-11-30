@@ -1,0 +1,33 @@
+format = 4
+id = "github.com/MiracleForest/iAutomaticFishing"
+version = "1.7.0"
+
+[info]
+name = "iAutomaticFishing"
+description = "A Minecraft Autofish mod for the LeviLamina mod loader."
+tags = []
+logo = "https://github.com/MiracleForest/iAutomaticFishing/blob/main/icon.jpg?raw=true"
+
+[[variants.""]]
+side = "client"
+platform = "win-x64"
+
+[variants."".deps]
+"github.com/LiteLDev/LeviLamina" = "26.60.*"
+
+[[variants."".assets]]
+type = "zip"
+urls = ["https://{{id}}/releases/download/v{{version}}/iAutomaticFishing-windows-x64.zip"]
+place = [{ src = "iAutomaticFishing/", dest = "mods/iAutomaticFishing/" }]
+
+[[variants.""]]
+side = "server"
+platform = "win-x64"
+
+[variants."".deps]
+"github.com/LiteLDev/LeviLamina" = "26.60.*"
+
+[[variants."".assets]]
+type = "zip"
+urls = ["https://{{id}}/releases/download/v{{version}}/iAutomaticFishing-windows-x64.zip"]
+place = [{ src = "iAutomaticFishing/", dest = "mods/iAutomaticFishing/" }]

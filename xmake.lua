@@ -3,8 +3,9 @@ add_rules("plugin.vsxmake.autoupdate")
 add_rules("plugin.compile_commands.autoupdate")
 
 add_repositories("levimc-repo https://github.com/LiteLDev/xmake-repo.git")
+add_repositories("miracleforest-repo https://github.com/MiracleForest/xmake-repo.git")
 
-add_requires("levilamina 26.51.5", { configs = { target_type = "client" } })
+add_requires("levilamina 26.60.*", { configs = { target_type = "client" } })
 add_requires("levibuildscript 0.6.1")
 
 if not has_config("vs_runtime") then
