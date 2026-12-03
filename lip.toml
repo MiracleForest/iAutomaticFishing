@@ -5,7 +5,7 @@ version = "1.7.0"
 [info]
 name = "iAutomaticFishing"
 description = "A Minecraft Autofish mod for the LeviLamina mod loader."
-tags = []
+tags = ["utility"]
 logo = "https://github.com/MiracleForest/iAutomaticFishing/blob/main/icon.jpg?raw=true"
 
 [[variants.""]]
